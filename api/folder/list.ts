@@ -26,7 +26,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     const files = await imagekit.listFiles({
       path,
-      limit: 100,
+      limit: 200,
       includeFolder: true,
       type:"all"
     })
